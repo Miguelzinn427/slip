@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+}
+.slipknot img{
+    width: 600px;
+    height: auto;
+    margin: auto;
+    display: block;
+}
+thead{
+    font-size: 20px;
+    font-family: "Oswald",sans-serif;
+
+}
+th{
+    border: 1px solid black;
+    border-radius: 05px;
+    text-align: center;
+    border-spacing: 10px;
+    font-family: "Montserrat",sans-serif;
+}
+td{
+    border: 1px solid black;
+    border-radius: 05px;
+    text-align: center;
+    border-spacing: 10px;
+    font-family: "Montserrat",sans-serif;
+}
+.tabela{
+    width: 50%;
+    background-color: rgba(161, 98, 4, 0.336);
+}
+ @media(max-width: 600px){
+
+    body{
+        padding: 20px;
+    }
+
+    .slipknot img{
+        width: 100%;
+        max-width: 100%;
+    }
+ }
